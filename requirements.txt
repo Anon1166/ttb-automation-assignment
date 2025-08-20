@@ -1,0 +1,12 @@
+# Common
+robotframework
+
+# For API Tests
+requests
+robotframework-requests
+
+# For Web UI Tests
+robotframework-seleniumlibrary
+
+# For Mobile UI Tests
+robotframework-appiumlibrary

@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Robot Framework results
+reports/
+log.html
+report.html
+output.xml
+pabot_results/
+
+# VSCode settings
+.vscode/
