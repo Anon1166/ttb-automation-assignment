@@ -10,5 +10,5 @@ Login failed - Password incorrect
     [Tags]             negative
     Open Login Page
     Attempt To Login    ${VALID_USERNAME}    ${INVALID_PASSWORD}
-    Verify Failed Login    Your password is invalid!
+    Verify Failed Login    ${ERROR_MSG_INVALID_PASSWORD}
     [Teardown]    Close Browser

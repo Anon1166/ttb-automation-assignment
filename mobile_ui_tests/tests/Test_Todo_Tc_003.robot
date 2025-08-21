@@ -8,6 +8,7 @@ Suite Teardown    Close Down Application
 *** Test Cases ***
 TC_Change_Theme_003
     [Documentation]    Change App Theme.
+    [Tags]             positive settings
     Navigate To Settings
     Change Theme To Dark
     Navigate Back To Main Screen

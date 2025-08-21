@@ -8,7 +8,9 @@ Suite Teardown    Close Down Application
 *** Test Cases ***
 TC_Delete_Item_002
     [Documentation]    Delete a To-Do Item.
-    Add New Todo Item    Item to be deleted
-    Verify Todo Item Exists In List    Item to be deleted
-    Delete Todo Item    Item to be deleted
-    Verify Todo Item Does Not Exist    Item to be deleted
+    [Tags]             positive core-todo
+    ${todo_text}=    Set Variable    Item to be deleted
+    Add New Todo Item    ${todo_text}
+    Verify Todo Item Exists In List    ${todo_text}
+    Delete Todo Item    ${todo_text}
+    Verify Todo Item Does Not Exist    ${todo_text}

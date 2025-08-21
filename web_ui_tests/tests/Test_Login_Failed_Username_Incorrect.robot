@@ -10,5 +10,5 @@ Login failed - Username not found
     [Tags]             negative
     Open Login Page
     Attempt To Login    ${INVALID_USERNAME}    ${INVALID_PASSWORD}
-    Verify Failed Login    Your username is invalid!
+    Verify Failed Login    ${ERROR_MSG_INVALID_USERNAME}
     [Teardown]    Close Browser

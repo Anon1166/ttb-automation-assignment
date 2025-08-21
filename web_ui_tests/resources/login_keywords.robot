@@ -9,6 +9,8 @@ ${VALID_USERNAME}    tomsmith
 ${VALID_PASSWORD}    SuperSecretPassword!
 ${INVALID_USERNAME}  tomholland
 ${INVALID_PASSWORD}  Password!
+${ERROR_MSG_INVALID_PASSWORD}    Your password is invalid!
+${ERROR_MSG_INVALID_USERNAME}    Your username is invalid!
 
 
 *** Keywords ***
