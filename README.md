@@ -1,5 +1,3 @@
----
-
 This project is structured by test type, Here is how the project folders map back to the original assignment tasks:
 
 * **Task 1: Check duplicate items**
@@ -25,5 +23,3 @@ This project is structured by test type, Here is how the project folders map bac
 * **Task 6: Simple Cipher Algorithm**
     * **Location:** `custom_libraries/simple_cipher.py`
     * **Description:** A Python function to solve the cipher decryption problem.
-
----
